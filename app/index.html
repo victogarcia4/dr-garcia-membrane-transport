@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Membrane Transport · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="How do substances cross a cell membrane, and what drives their movement?"
+    />
+    <meta name="theme-color" content="#071425" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="membrane-transport-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">
+            <a href="https://dr-garcia-chapter-3.netlify.app/"
+              >Chapter 3 home</a
+            >
+            &nbsp; / &nbsp; Cells
+          </p>
+          <h1>Membrane Transport</h1>
+        </div>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+      <nav class="wrap lesson-nav" aria-label="Chapter 3 lessons">
+        <span aria-current="page">Membrane Transport</span>
+        <a href="https://dr-garcia-cell-cycle.netlify.app/">Cell Cycle</a>
+      </nav>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/cover.jpg"
+            aria-label="Membrane Transport, narrated in English"
+            src="media/membrane-transport.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/membrane-transport.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">Selective permeability</p>
+            <p id="words">
+              How do substances cross a cell membrane, and what drives their
+              movement?
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">03:46</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="compare">
+            Identify the process
+          </button>
+          <button aria-pressed="false" data-view="explore">
+            Explore structures
+          </button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">
+            Check understanding
+          </button>
+        </div>
+        <div id="compare">
+          <h2>Identify the route and driving force</h2>
+          <div id="challenge">
+            <img id="scene" src="media/cover.jpg" alt="" />
+            <div>
+              <p class="eyebrow" id="step"></p>
+              <h3 tabindex="-1" id="prompt"></h3>
+              <div
+                class="row"
+                id="choices"
+                role="group"
+                aria-labelledby="prompt"
+              ></div>
+              <p id="hint" role="status"></p>
+              <div class="row">
+                <button id="advance" class="primary" hidden>Next step</button
+                ><button id="replay">Review the scene</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="explore" class="pane" hidden>
+          <div>
+            <h2>Routes across the membrane</h2>
+            <p class="muted">Select a structure to find it in the animation.</p>
+            <div id="structures" class="row"></div>
+            <div id="structureText" aria-live="polite"></div>
+          </div>
+          <div id="map">
+            <img id="anatomy" src="media/cover.jpg" alt="" />
+            <div id="pin" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div id="case" class="pane" hidden>
+          <div>
+            <h2>Predict the outcome</h2>
+            <label for="condition">Choose a scenario</label>
+            <select id="condition">
+              <option>Oxygen reaches equilibrium</option>
+              <option>A red blood cell shrinks</option>
+              <option>ATP becomes unavailable</option>
+            </select>
+            <p class="eyebrow">Starting point</p>
+            <p id="normal"></p>
+            <button class="review">Review the scene</button>
+          </div>
+          <div>
+            <h3 id="changed"></h3>
+            <p id="result" aria-live="polite"></p>
+            <audio
+              id="explain"
+              preload="none"
+              controls
+              aria-label="Condition explanation"
+            ></audio>
+            <p class="muted">Kokoro · af_heart · US English</p>
+          </div>
+        </div>
+        <div id="check" hidden>
+          <div class="row">
+            <h2 class="grow">Practice</h2>
+            <button id="reset">Start over</button>
+          </div>
+          <div id="practice"></div>
+          <p id="feedback" role="status"></p>
+          <div class="row">
+            <button class="primary" id="submit">Check answer</button
+            ><button id="revisit" hidden>Review the scene</button>
+          </div>
+        </div>
+      </section>
+      <details open>
+        <summary>Compare the eight transport processes</summary>
+        <div class="compare-grid">
+          <section>
+            <h2>Passive movement</h2>
+            <ul>
+              <li>
+                <strong>Simple diffusion.</strong> Oxygen passes through the
+                lipid bilayer down its concentration gradient.
+              </li>
+              <li>
+                <strong>Facilitated diffusion.</strong> A channel or carrier
+                provides a route down a gradient. The membrane protein does not
+                spend ATP on that step.
+              </li>
+              <li>
+                <strong>Osmosis.</strong> Water moves across a selectively
+                permeable membrane. With equal pressure, net movement is toward
+                the side with more nonpenetrating solute.
+              </li>
+              <li>
+                <strong>Filtration.</strong> A net pressure difference pushes
+                fluid and small solutes through a barrier.
+              </li>
+            </ul>
+          </section>
+          <section>
+            <h2>Energy-dependent movement</h2>
+            <ul>
+              <li>
+                <strong>Active transport.</strong> The sodium–potassium pump
+                uses ATP to move ions against their electrochemical gradients.
+              </li>
+              <li>
+                <strong>Endocytosis.</strong> The membrane encloses fluid
+                (pinocytosis), large particles (phagocytosis) or specific
+                material bound to receptors (receptor-mediated endocytosis).
+              </li>
+              <li>
+                <strong>Exocytosis.</strong> A vesicle fuses with the cell
+                surface and releases its contents outside.
+              </li>
+              <li>
+                <strong>Transcytosis.</strong> Cargo enters at one surface and
+                leaves at another through a combination of endocytosis and
+                exocytosis.
+              </li>
+            </ul>
+          </section>
+        </div>
+      </details>
+      <details>
+        <summary>How to read the models</summary>
+        <p>
+          The top of the membrane faces the extracellular fluid in the diffusion
+          and pump scenes. The kidney scene shows a filtration barrier. The
+          final scene shows two surfaces of a single cell. The models simplify
+          size, speed, binding sites and membrane shape.
+        </p>
+        <p>
+          Tonicity compares how a solution affects the volume of a cell. It
+          depends on solutes that cannot freely cross the membrane. In an
+          isotonic solution water still moves in both directions. Osmotic
+          pressure is the pressure needed to prevent net water movement by
+          osmosis.
+        </p>
+        <p>
+          An ion’s electrochemical gradient combines its concentration
+          difference with the electrical forces across a membrane. Vesicle
+          transport uses energy, and its direction depends on the cargo’s
+          destination.
+        </p>
+      </details>
+      <details>
+        <summary>Sources and downloadable materials</summary>
+        <p>
+          Chapter 3 course outline, section 3.3 and transport comparison table,
+          and Hole’s Human Anatomy &amp; Physiology, 15th edition, Chapter 3,
+          slides 24–35. For more on the ion count see
+          <a href="https://pubmed.ncbi.nlm.nih.gov/10706288/"
+            >Holmgren and colleagues on the sodium–potassium pump</a
+          >.
+        </p>
+        <p>Narrated with Kokoro’s af_heart voice in US English.</p>
+        <div class="row">
+          <a download href="media/membrane-transport.mp4">Download MP4 (720p)</a
+          ><a download href="media/English.vtt">English captions</a
+          ><a href="transcript.txt">Descriptive transcript</a>
+        </div>
+      </details>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>

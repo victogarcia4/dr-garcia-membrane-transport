@@ -1,0 +1,67 @@
+Membrane Transport · Dr. Victor Garcia Martinez
+Descriptive transcript
+
+00:00  Membrane transport
+[Visual] Two teal rows of phospholipid heads surround oily tails. Pairs of red spheres move through the bilayer. A gold glucose molecule travels by a violet carrier.
+
+00:01  Oxygen and glucose are both outside a cell. Why can oxygen slip through the membrane while glucose needs help?
+00:08  Look between the two rows of phospholipid heads. The oily interior of this double layer makes the membrane selective.
+00:15  Follow each substance. What moves it, and does the cell spend energy?
+
+00:20  Simple diffusion
+[Visual] More red oxygen pairs begin above the membrane. The two sides approach equal concentrations. Molecules keep moving in both directions.
+
+00:20  The paired red spheres represent oxygen molecules. There are more of them outside the cell than inside.
+00:27  Each molecule moves randomly. Oxygen can dissolve in the lipid layer and cross in either direction.
+00:33  More oxygen crosses from the crowded side to the less crowded side. That net movement is diffusion.
+00:40  At equilibrium, molecules still cross both ways. The rates balance, so there is no net movement.
+
+00:47  Facilitated diffusion
+[Visual] On the left a violet carrier changes shape around gold glucose. On the right ions pass through an open blue channel.
+
+00:47  Glucose is polar. It does not readily cross the oily center of the membrane.
+00:52  Watch a glucose molecule bind to a carrier. The carrier changes shape and releases glucose on the other side.
+00:59  In this example, glucose moves down its concentration gradient. The carrier does not need ATP for this step.
+01:06  A channel provides another route. When open, it lets selected ions move down their electrochemical gradients.
+
+01:14  Osmosis and tonicity
+[Visual] The three cells start alike. The left cell stays disc-shaped, the middle cell shrinks and develops ridges, and the right cell swells. Blue dots represent water.
+
+01:15  Osmosis is the net movement of water across a selectively permeable membrane. At equal pressure, water moves toward the side with more solute that cannot cross.
+01:25  Compare three red blood cells. In the isotonic solution on the left, water enters and leaves at equal rates. The cell keeps its shape.
+01:34  In the middle, the outside solution is hypertonic. More water leaves than enters. The cell shrinks.
+01:40  On the right, the solution is hypotonic. Water enters faster than it leaves. The cell swells and may burst.
+
+01:47  Filtration
+[Visual] Blue water and small gold solutes move through openings in a kidney filter. Red blood cells and large violet proteins remain above the barrier.
+
+01:48  Now look at a filter in the kidney. What pushes water through this barrier?
+01:52  Blood pressure favors movement of fluid out of the tiny blood vessels. Opposing pressures reduce that flow.
+01:59  When the net pressure favors filtration, water and small solutes pass through together.
+02:04  Blood cells and most large proteins stay in the bloodstream. Pressure drives this movement, even without a concentration difference.
+
+02:13  The sodium–potassium pump
+[Visual] A violet pump takes three orange sodium ions from below and releases them above. It brings two blue potassium ions back inside.
+
+02:13  Moving ions against their electrochemical gradients takes energy. Watch one cycle of the sodium potassium pump.
+02:21  Three sodium ions bind on the inside. Energy from ATP changes the shape of the pump.
+02:28  The pump opens outward and releases sodium. Two potassium ions then bind from outside.
+02:34  The pump returns to its inward facing shape and releases potassium. Count three sodium ions out and two potassium ions in for each ATP used.
+
+02:45  Vesicles in and out
+[Visual] On the left the membrane folds inward around a package and closes. On the right a vesicle merges with the surface and releases its cargo.
+
+02:46  On the left, the membrane wraps around material and pinches off inside the cell. This is endocytosis.
+02:53  Pinocytosis takes in fluid. Phagocytosis takes in large particles. In receptor mediated endocytosis, specific cargo binds to receptors.
+03:03  Now look to the right. A vesicle inside the cell fuses with the plasma membrane and releases its contents outside.
+03:11  This is exocytosis. Nerve cells use it to release chemical messengers.
+
+03:16  Across the cell
+[Visual] A package enters at the upper surface. A vesicle carries it through the cell, fuses with the lower surface and releases the package below.
+
+03:17  What if a package must travel all the way across a cell?
+03:20  Endocytosis brings the cargo into a vesicle at one surface. The vesicle travels through the cytoplasm.
+03:27  At the opposite surface, exocytosis releases the cargo. Together these events form a route called transcytosis.
+03:35  To identify a transport process, ask what moves, which route it takes, and what drives the movement.
+
+[Closing credits] Created by Dr. Victor Garcia Martinez, MSN-FNP, RN, Associate Professor, Lone Star College-North Harris. Narrated with Kokoro af_heart.

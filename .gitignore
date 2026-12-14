@@ -1,0 +1,18 @@
+# Only the published app, generator source and project notes belong in Git.
+/*
+!/.gitignore
+!/app/
+!/production/
+!/plan.md
+!/handoff.md
+!/README.md
+!/netlify.toml
+/production/cache/
+**/__pycache__/
+*.pyc
+*.onnx
+*.bin
+.env*
+
+# Local Netlify folder
+.netlify
