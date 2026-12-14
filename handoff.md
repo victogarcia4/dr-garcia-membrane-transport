@@ -1,6 +1,6 @@
 # Membrane Transport handoff · December 14, 2026
 
-[Open the lesson](https://dr-garcia-membrane-transport.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) · [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
+[Open the lesson](https://dr-garcia-membrane-transport.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-composite-cell.netlify.app/) · [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
 
 [GitHub](https://github.com/victogarcia4/dr-garcia-membrane-transport) · [Teaching plan and sources](plan.md)
 
