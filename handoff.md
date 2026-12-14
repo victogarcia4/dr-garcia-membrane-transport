@@ -1,10 +1,10 @@
 # Membrane Transport handoff · December 14, 2026
 
-[Open the lesson](https://dr-garcia-membrane-transport.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
+[Open the lesson](https://dr-garcia-membrane-transport.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) · [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
 
 [GitHub](https://github.com/victogarcia4/dr-garcia-membrane-transport) · [Teaching plan and sources](plan.md)
 
-The Desktop folder is `Membrane Transport`. Keep the two lesson links and the home link within Chapter 3. Use the same chapter home in the sibling lesson. The site serves the static app folder with no build step.
+The Desktop folder is `Membrane Transport`. Keep the two lesson links and the home link within Chapter 3. All three lessons link to each other and the same chapter home. The site serves the static app folder with no build step.
 
 ## Media
 
